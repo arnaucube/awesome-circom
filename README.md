@@ -55,6 +55,7 @@
 - [CIVER](https://github.com/costa-group/circom_civer) - A circuit verification tool built on Z3 SMT-solver
 - [Hardhat ZKit](https://github.com/dl-solarity/hardhat-zkit) - The ultimate TypeScript environment for Circom development
 - [circomkit](https://github.com/erhant/circomkit) - A testing & development environment for Circom
+- [circom-lens](https://github.com/Furkanaydn44/circom-lens) - CLI, MCP server and GitHub Action that break down R1CS constraints per template and diff them between circuit versions
 
 ## Tutorials & docs
 - [docs.circom.io](https://docs.circom.io/) - Official Circom docs
